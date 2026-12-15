@@ -1,0 +1,32 @@
+# Model checkpoints & weights (hosted in GitHub Releases)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Archives & large binaries
+*.zip
+*.tar.gz
+*.mov
+*.mp4
+*.avi
+
+# Training datasets & generated outputs
+training/inputs/
+outputs/
+demo/outputs/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+vendor/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

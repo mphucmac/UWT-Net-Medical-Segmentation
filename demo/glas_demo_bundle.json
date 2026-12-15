@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "reference_checkpoint": "glas_UWTNet/model.pth",
+  "reference_dataset": "glas",
+  "reference_input_size": [
+    512,
+    512
+  ],
+  "checkpoint_sha256": "f2b141bac8a0476537259f84151be02d8fb29f216cfbc2f471473a5ed581d8ca",
+  "sample_ids": {
+    "cvc": [
+      "1",
+      "178",
+      "256",
+      "334",
+      "413",
+      "492",
+      "570",
+      "99"
+    ],
+    "glas": [
+      "testA_1",
+      "testA_30",
+      "testA_51",
+      "testB_19",
+      "train_21",
+      "train_43",
+      "train_64",
+      "train_9"
+    ]
+  },
+  "selection": "Eight evenly spaced IDs per dataset in lexicographic filename order.",
+  "split_membership": "Unverified. Samples are for pipeline demonstration, not an independent test set.",
+  "cvc_note": "CVC weights are not included. Provide your own CVC model.pth and config.yml.",
+  "cvc_source": "Local prepared ClinicDB PNGs, raw RGB TIFF decoded with tifffile, masks thresholded >=128.",
+  "reference_source": "User-provided glas_UWTNet folder. Its config declares GlaS.",
+  "training_source_sha256": {
+    "reproduce.py": "98bf2f757bc2547313137b7cccceaffc0e50065efea3714923f82f7dc15e6da7",
+    "dataset.py": "1ec03416db656f51b25ae076c08c13f8d19c6aae589dd3ed0256d1ac653abd57",
+    "UWTNet.py": "f85e49b926037edba3dbe18757c02c528530374b7e0e3f6ff987353f9244fcde",
+    "requirements.txt": "1c5cedeee3473caa410a730f1bff5f8622ac399d054a1688c7f8098f88d36c2f"
+  }
+}

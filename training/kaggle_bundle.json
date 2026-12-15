@@ -1,0 +1,23 @@
+{
+  "bundle_version": 2,
+  "code_sha256": {
+    "reproduce.py": "1b1433ac1e2b5d7968e9c40a462c18d7d3608844fa97dd7fafaf5417cec0200f",
+    "UWTNet.py": "f85e49b926037edba3dbe18757c02c528530374b7e0e3f6ff987353f9244fcde",
+    "dataset.py": "1ec03416db656f51b25ae076c08c13f8d19c6aae589dd3ed0256d1ac653abd57",
+    "losses.py": "92ece4fd920e73600892c04cc97c11d96915566d097d5cf6e3d7d938705a1d9c",
+    "metrics.py": "bc1102467dae71518daf6256d87aa0dd772af524851ee149a3896065d5fa6d27",
+    "requirements.txt": "daaa2729c8e110bcd1aad4cd6e531627178d9c16b7dd5cf3abb114ba53fb36f6"
+  },
+  "dataset_fingerprints": {
+    "glas": "fdc5ac078e769f98f090e2a77cd96335b85053b21eb3467908aad47e0156613e",
+    "cvc": "84ba2e8d2f3fb94826bf6880f77fff9bddedbbc1e86a04c7988604635a34109a"
+  },
+  "counts": {
+    "glas": 165,
+    "cvc": 612
+  },
+  "precision_default": "CUDA FP16 autocast with FP32 loss",
+  "augmentation_version": "2.0.8",
+  "python_versions": "3.10 through 3.13",
+  "source_note": "Prepared from local raw files. Exact author preprocessing and split mapping are unverified."
+}

@@ -1,0 +1,15 @@
+# Project-local Kaggle dependencies for Python 3.10 through 3.13.
+# Keep the platform CUDA PyTorch. Modern augmentation versions change random draws.
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.6.1
+scikit-image==0.25.2
+opencv-python-headless==4.11.0.86
+albumentations==2.0.8
+albucore==0.0.24
+PyWavelets==1.8.0
+pydantic==2.11.7
+PyYAML==6.0.2
+Pillow==11.2.1
+pandas==2.2.3
+tqdm==4.67.1
