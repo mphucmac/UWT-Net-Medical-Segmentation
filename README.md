@@ -6,7 +6,7 @@
 
 An analysis, reproducible Kaggle training pipeline, and interactive Colab/local segmentation demo for **UWT-Net** (*UWT-Net: Mining low-frequency feature information for medical image segmentation*, Zhang et al., MICCAI 2025).
 
-Prepared by **Group 2** — School of Information and Communication Technology, Hanoi University of Science and Technology (HUST), Vietnam.
+
 
 ---
 
