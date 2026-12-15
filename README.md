@@ -1,5 +1,9 @@
 # UWT-Net: Medical Image Segmentation through Multi-Frequency Feature Extraction
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mphucmac/UWT-Net-Medical-Segmentation/blob/main/demo/GlaS_Result_Demo.ipynb)
+[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-blue)](https://github.com/mphucmac/UWT-Net-Medical-Segmentation/releases/tag/v1.0.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 An analysis, reproducible Kaggle training pipeline, and interactive Colab/local segmentation demo for **UWT-Net** (*UWT-Net: Mining low-frequency feature information for medical image segmentation*, Zhang et al., MICCAI 2025).
 
 Prepared by **Group 2** — School of Information and Communication Technology, Hanoi University of Science and Technology (HUST), Vietnam.
@@ -94,10 +98,13 @@ Large binary artifacts (trained weights, full dataset upload archives, presentat
 
 ### 1. Run the GlaS Segmentation Demo
 
-#### Option A: Google Colab (Recommended)
-1. Download `glas_demo_bundle.zip` from [Release `v1.0.0`](https://github.com/mphucmac/UWT-Net-Medical-Segmentation/releases/tag/v1.0.0).
-2. Open [Google Colab](https://colab.research.google.com/) and upload [`demo/GlaS_Result_Demo.ipynb`](demo/GlaS_Result_Demo.ipynb).
-3. Select a GPU runtime (**Runtime → Change runtime type → GPU**) and run the cells in order, uploading `glas_demo_bundle.zip` when prompted.
+#### Option A: Google Colab (1-Click, Recommended)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mphucmac/UWT-Net-Medical-Segmentation/blob/main/demo/GlaS_Result_Demo.ipynb)
+
+1. Click the **Open in Colab** badge above to launch [`demo/GlaS_Result_Demo.ipynb`](demo/GlaS_Result_Demo.ipynb) directly from this repository.
+2. Select a GPU runtime (**Runtime → Change runtime type → GPU**).
+3. Run the cells in order — the setup cell automatically downloads `glas_demo_bundle.zip` from [Release `v1.0.0`](https://github.com/mphucmac/UWT-Net-Medical-Segmentation/releases/tag/v1.0.0) (with a manual upload fallback if needed).
 
 #### Option B: Local Environment
 1. Download `glas_UWTNet_model.pth` from [Release `v1.0.0`](https://github.com/mphucmac/UWT-Net-Medical-Segmentation/releases/tag/v1.0.0) and place it at:

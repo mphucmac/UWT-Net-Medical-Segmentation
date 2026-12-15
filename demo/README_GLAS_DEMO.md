@@ -1,5 +1,7 @@
 # GlaS demo on Google Colab
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mphucmac/UWT-Net-Medical-Segmentation/blob/main/demo/GlaS_Result_Demo.ipynb)
+
 Use this notebook to show a GlaS image, run UWT-Net segmentation, and record your screen. It loads an existing trained checkpoint; it does not train a model.
 
 ## Files to download
@@ -13,12 +15,11 @@ The bundle includes `glas_UWTNet/model.pth` and its `config.yml`. This is a **Gl
 
 ## Run on Colab
 
-1. Open [Google Colab](https://colab.research.google.com/).
-2. Choose **File → Upload notebook** and upload `GlaS_Result_Demo.ipynb`.
-3. Choose **Runtime → Change runtime type**, select a **GPU**, and connect to the runtime.
-4. Run the first code cell. When prompted, upload `glas_demo_bundle.zip`.
-5. Continue running the setup, checkpoint, and image-selection cells in order.
-6. Run **Show an input image**, then **Run segmentation**.
+1. Click **[Open in Colab](https://colab.research.google.com/github/mphucmac/UWT-Net-Medical-Segmentation/blob/main/demo/GlaS_Result_Demo.ipynb)** (or open [Google Colab](https://colab.research.google.com/) and upload `GlaS_Result_Demo.ipynb`).
+2. Choose **Runtime → Change runtime type**, select a **GPU**, and connect to the runtime.
+3. Run the first code cell — it automatically downloads `glas_demo_bundle.zip` from [GitHub Release `v1.0.0`](https://github.com/mphucmac/UWT-Net-Medical-Segmentation/releases/tag/v1.0.0) (with a manual upload fallback if offline).
+4. Continue running the setup, checkpoint, and image-selection cells in order.
+5. Run **Show an input image**, then **Run segmentation**.
 
 The setup extracts the bundle into `/content/glas-demo`. Google Drive mounting is not needed. Missing PyWavelets, PyYAML, or tifffile packages are installed inside that demo folder. Colab's existing PyTorch, NumPy, and OpenCV are retained.
 
